@@ -1,23 +1,80 @@
-# Healthlens
 
-An evidence-based health information platform that helps users understand health claims through reliable medical sources.
+# HealthLens
 
-## Problem
+An evidence-based health information platform designed to help users understand health-related questions through trusted medical sources.
 
-Health misinformation spreads rapidly through multiple mediums and as a result people often struggle when it comes to being able to determine if certain information is reliable from misleading claims.
+## Project Overview
 
-## Solution
-
-Through HealthLens, the web application is able to retrieve information from trusted health publications and is also able to present understandable explanations backed by references.
+HealthLens aims to make reliable health information more accessible by retrieving relevant evidence from trusted medical publications and presenting understandable explanations with supporting references.
 
 ## Tech Stack
 
+### Frontend
 - React
 - Vite
+- JavaScript
+- Tailwind CSS
+- Axios
+
+### Backend
 - Python
 - FastAPI
+- Uvicorn
+
+### Planned Technologies
 - SQLite
+- Scikit-learn (TF-IDF information retrieval)
+- Ollama (optional local language model)
 
-## Project Status
+## Current Features
 
-Under development.
+- React frontend setup
+- FastAPI backend
+- Frontend-to-backend communication
+- Health check endpoint
+- Health question submission endpoint
+- Initial question submission interface
+
+## Project Structure
+
+```text
+HealthLens/
+├── backend/
+│   └── main.py
+├── frontend/
+│   ├── src/
+│   │   ├── api/
+│   │   │   └── client.js
+│   │   ├── App.jsx
+│   │   └── index.css
+│   └── package.json
+├── .gitignore
+└── README.md
+```
+
+## Running Locally
+
+### Backend
+
+```powershell
+cd backend
+.\venv\Scripts\Activate.ps1
+python -m uvicorn main:app --reload
+```
+
+### Frontend
+
+```powershell
+cd frontend
+npm run dev
+```
+
+Frontend: http://localhost:5173
+
+Backend: http://127.0.0.1:8000
+
+API Documentation: http://127.0.0.1:8000/docs
+
+## Disclaimer
+
+HealthLens is an educational project and is not intended to diagnose medical conditions or replace professional medical advice.
